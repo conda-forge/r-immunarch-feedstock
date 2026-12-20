@@ -3,7 +3,7 @@
 
 package:
   name: r-immunarch
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 03a9231ac44c27d80c93bd7a078df105fc8eb0f602e6baec6f8d03cc139ed0f7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
